@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda</title>
+    <link rel="icon" href="img/icon.jpg" type="image/jpeg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="70" class="bg-light">
+
+    <!-- NAVBAR PASTEL -->
+    <nav id="menu" class="navbar navbar-expand-lg fixed-top navbar-light bg-success-subtle">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                🌸 Florería Bloom & Garden
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="container my-5 pt-5">
+
+        <h2 class="text-center mb-4 text-success">Nuestros Productos</h2>
+
+        <!-- TABS -->
+        <ul class="nav nav-tabs mb-4 justify-content-center">
+            <li class="nav-item">
+                <button class="nav-link active text-success" data-bs-toggle="tab" data-bs-target="#ropa">
+                    Ramos
+                </button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link text-success" data-bs-toggle="tab" data-bs-target="#tecnologia">
+                    Plantas
+                </button>
+            </li>
+            <li class="nav-item">
+                <span class="badge bg-warning-subtle text-dark ms-2 align-self-center">
+                    Novedad
+                </span>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+
+            <!-- RAMOS -->
+            <div class="tab-pane fade show active" id="ropa">
+                <h5 class="mb-4 text-success">Ramos</h5>
+
+                <div class="row g-4">
+
+                    <!-- CARD 1 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 position-relative shadow-sm">
+                            <span class="badge bg-danger-subtle text-danger position-absolute top-0 end-0 m-2">
+                                Oferta -20%
+                            </span>
+                            <img src="img/ramo rosas rojas.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h6 class="card-title">Ramo de Rosas Rojas</h6>
+                                <p class="card-text">Amor y pasión</p>
+                                <button class="btn btn-outline-success btn-sm" data-bs-toggle="tooltip"
+                                    title="Ver detalles del producto">
+                                    Ver detalles
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    Agregar al carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 position-relative shadow-sm">
+                            <span class="badge bg-danger-subtle text-danger position-absolute top-0 end-0 m-2">
+                                Oferta -15%
+                            </span>
+                            <img src="img/ramo primaveral.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h6 class="card-title">Ramo Primaveral</h6>
+                                <p class="card-text">Flores mixtas</p>
+                                <button class="btn btn-outline-success btn-sm">Ver detalles</button>
+                                <button class="btn btn-outline-secondary btn-sm">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="col-md-4">
+                        <div class="card h-100 position-relative shadow-sm">
+                            <span class="badge bg-danger-subtle text-danger position-absolute top-0 end-0 m-2">
+                                Oferta -10%
+                            </span>
+                            <img src="img/ramo de girasoles.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h6 class="card-title">Ramo de Girasoles</h6>
+                                <p class="card-text">Alegría y energía</p>
+                                <button class="btn btn-outline-success btn-sm">Ver detalles</button>
+                                <button class="btn btn-outline-secondary btn-sm">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PLANTAS -->
+            <div class="tab-pane fade" id="tecnologia">
+                <h5 class="mb-4 text-success">Plantas</h5>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/orquidea.jpg" class="card-img-top">
+                            <div class="card-body text-center">
+                                <h6>Orquídeas</h6>
+                                <p>Elegancia natural para interiores.</p>
+                                <button class="btn btn-success text-white btn-sm">
+                                    Consultar disponibilidad
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/rosas.jpg" class="card-img-top">
+                            <div class="card-body text-center">
+                                <h6>Rosas</h6>
+                                <p>Clásicas y llenas de significado.</p>
+                                <button class="btn btn-success text-white btn-sm">
+                                    Consultar disponibilidad
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/planta.jpg" class="card-img-top">
+                            <div class="card-body text-center">
+                                <h6>Plantas ornamentales</h6>
+                                <p>Vida y frescura para tu hogar.</p>
+                                <button class="btn btn-success text-white btn-sm">
+                                    Consultar disponibilidad
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER (SIN CAMBIOS) -->
+    <footer class="bg-dark text-white py-3">
+        <div class="container d-flex justify-content-between">
+            <span>Curso de Diseño y Desarrollo Web</span>
+            <span>Evaluación Integral | 2025-II</span>
+            <div>
+                <i class="bi bi-instagram me-2"></i>
+                <i class="bi bi-youtube"></i>
+                <i class="bi bi-tiktok"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+    </script>
+
+</body>
+
+</html>

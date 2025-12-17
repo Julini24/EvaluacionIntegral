@@ -1,0 +1,177 @@
+body {
+    scroll-behavior: smooth
+}
+
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1)
+}
+
+:root {
+    --rosa-pastel: #fde2e4;
+    --verde-menta: #e2f5ea;
+    --amarillo-crema: #fff4cc;
+    --celeste-pastel: #e8f4fa;
+    --texto-principal: #444;
+}
+
+body {
+    background-color: #fafafa;
+    color: var(--texto-principal);
+}
+
+/* Secciones */
+.section-rosa {
+    background-color: var(--rosa-pastel);
+}
+
+.section-verde {
+    background-color: var(--verde-menta);
+}
+
+.section-amarillo {
+    background-color: var(--amarillo-crema);
+}
+
+.section-celeste {
+    background-color: var(--celeste-pastel);
+}
+
+/* Cards */
+.card {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Botón floral */
+.btn-floral {
+    background-color: #f7b2bd;
+    color: #fff;
+    border-radius: 50px;
+}
+
+.btn-floral:hover {
+    background-color: #f49ca8;
+    color: #fff;
+}
+
+/* ===============================
+   NAVBAR
+   =============================== */
+.navbar {
+    background-color: #f7b2bd !important;
+    /* rosa pastel */
+}
+
+.navbar .nav-link,
+.navbar-brand {
+    color: #fff !important;
+}
+
+.navbar .nav-link:hover {
+    opacity: 0.85;
+}
+
+/* ===============================
+   CARRUSEL
+   =============================== */
+.carousel-caption {
+    color: white;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+/* ===============================
+   SECCIONES
+   =============================== */
+.section-rosa {
+    background-color: var(--rosa-pastel);
+}
+
+.section-verde {
+    background-color: var(--verde-menta);
+}
+
+.section-amarillo {
+    background-color: var(--amarillo-crema);
+}
+
+.section-celeste {
+    background-color: var(--celeste-pastel);
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+/* ===============================
+   BOTONES
+   =============================== */
+.btn-floral {
+    background-color: #f7b2bd;
+    color: #fff;
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+}
+
+.btn-floral:hover {
+    background-color: #f49ca8;
+    color: #fff;
+}
+
+/* ===============================
+   ICONOS
+   =============================== */
+.icon-flor {
+    color: #f49ca8;
+}
+
+/* ===============================
+   TABLAS
+   =============================== */
+.table thead {
+    background-color: #fce1e4;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+footer {
+    background-color: #333;
+}
+
+footer span,
+footer i {
+    color: #fff;
+}
+
+/* ===============================
+   UTILITARIOS EXTRA
+   =============================== */
+.rounded-soft {
+    border-radius: 20px;
+}
+
+.shadow-soft {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* --- FOOTER PEGADO ABAJO --- */
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+body>.container,
+body>.container-fluid {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}

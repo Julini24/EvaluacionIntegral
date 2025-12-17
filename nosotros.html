@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nosotros</title>
+    <link rel="icon" href="img/icon.jpg" type="image/jpeg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="70" class="bg-light">
+
+    <!-- NAVBAR (PASTEL) -->
+    <nav id="menu" class="navbar navbar-expand-lg fixed-top navbar-light bg-success-subtle">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                🌸 Florería Bloom & Garden
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="container my-5 pt-5">
+
+        <h2 class="text-center mb-5 text-success">Nuestra Organización</h2>
+
+        <div class="row">
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="col-md-3">
+
+                <!-- MENÚ LATERAL -->
+                <div class="list-group mb-3"> <a
+                        class="list-group-item list-group-item-action active bg-success text-white"
+                        data-bs-toggle="list" href="#historia">Historia</a> <a
+                        class="list-group-item list-group-item-action" data-bs-toggle="list" href="#vision">Visión</a>
+                    <a class="list-group-item list-group-item-action" data-bs-toggle="list"
+                        href="#filosofia">Filosofía</a> </div>
+
+                <!-- BOTÓN COLLAPSE -->
+                <button class="btn btn-outline-success w-100 mb-3" data-bs-toggle="collapse" data-bs-target="#info">
+                    Nuestro Compromiso Floral
+                </button>
+
+                <div class="collapse" id="info">
+                    <div class="card card-body bg-success-subtle">
+                        Trabajamos con proveedores locales y nacionales que garantizan flores frescas y de alta calidad.
+                        Cada pedido es preparado cuidadosamente y revisado antes de su entrega.
+                        Además, promovemos prácticas sostenibles que respetan el medio ambiente.
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- COLUMNA DERECHA -->
+            <div class="col-md-9">
+                <div class="tab-content p-4 rounded bg-success-subtle shadow-sm">
+
+                    <!-- HISTORIA -->
+                    <div class="tab-pane fade show active" id="historia">
+                        <h5 class="text-success">🏷️ Historia</h5>
+                        <p>
+                            Bloom & Garden nace con la misión de llevar emociones a través de flores frescas y diseños
+                            creativos, trabajando con floristas expertos.
+                        </p>
+                        <p>
+                            Cada arreglo floral cuenta una historia única y transmite sentimientos auténticos.
+                        </p>
+                        <p>
+                            Nuestra florería se construye sobre la base de calidad, creatividad y confianza, ofreciendo
+                            flores seleccionadas cuidadosamente para cada ocasión especial.
+                        </p>
+                    </div>
+
+                    <!-- VISIÓN -->
+                    <div class="tab-pane fade" id="vision">
+                        <h5 class="text-success">🌿 Visión</h5>
+                        <p>
+                            Ser la florería líder en diseño floral y atención personalizada, destacando por innovación,
+                            calidad artesanal y respeto por la naturaleza.
+                        </p>
+                        <p>
+                            Queremos inspirar emociones y crear momentos inolvidables a través de cada arreglo.
+                        </p>
+                    </div>
+
+                    <!-- FILOSOFÍA -->
+                    <div class="tab-pane fade" id="filosofia">
+                        <h5 class="text-success">🌸 Filosofía</h5>
+                        <p>
+                            Cada flor transmite un sentimiento. Cuidamos cada detalle desde la selección hasta la
+                            entrega final.
+                        </p>
+                        <p>
+                            Nuestra filosofía se basa en la pasión, el compromiso y la excelencia floral.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ACORDEÓN -->
+        <hr class="my-5">
+
+        <h4 class="text-success">❓ Preguntas Frecuentes</h4>
+
+        <div class="accordion mt-3">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button bg-success-subtle" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq1">
+                        ¿De dónde provienen nuestras flores?
+                    </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show">
+                    <div class="accordion-body">
+                        Provienen de viveros especializados que garantizan frescura, calidad y prácticas responsables.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed bg-success-subtle" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq2">
+                        ¿Cuánto duran los arreglos?
+                    </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        Entre 5 y 10 días, dependiendo del tipo de flor y los cuidados recomendados.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER (SIN CAMBIOS) -->
+    <footer class="bg-dark text-white py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <span>Curso de Diseño y Desarrollo Web</span>
+            <span>Evaluación Integral | 2025-II</span>
+            <div>
+                <i class="bi bi-instagram me-2"></i>
+                <i class="bi bi-youtube"></i>
+                <i class="bi bi-tiktok"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
